@@ -78,3 +78,26 @@ footer {
   padding: 1rem;
   box-shadow: 0 -4px 8px rgba(0, 0, 0, 0.3);
 }
+
+body.evening {
+  background-color: #1e1a17;
+  color: #f5e9d8;
+}
+
+body.evening a {
+  color: #f0b865;
+}
+
+body.evening header,
+body.evening footer {
+  background-color: #2b241f;
+}
+
+#theme-toggle {
+  padding: 0.5rem 1rem;
+  border: 2px solid currentColor;
+  border-radius: 6px;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+} 
